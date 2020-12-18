@@ -25,7 +25,8 @@ This extension provides a blackbox file defining additional `sanitization method
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application uses DBC, JPA or Hibernate parameter binding, and you want to enable User input check Data flow analyzer with accurate results for the rule **Avoid cross-site scripting (persistent)**.
+When use AIP 8.3.29 or below, and your JEE application write pages to the web, and you want to enable User input check Data flow analyzer with accurate results for the rule **Avoid cross-site scripting (persistent)**.   
+For AIP 8.3.30 and above, this extension is not required, as the definition is now integrated in the standard configuration.   
 
 
 How can one notice such a configuration is required ?
@@ -43,7 +44,8 @@ The section to look for is starting with the message:
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with **all AIP versions from 8.3.3** and above, and will be also in future versions.
+This extension is compatible with **all AIP versions from 8.3.3** till 8.3.29.  
+It should not be used with AIP 8.3.30, and above.    
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
