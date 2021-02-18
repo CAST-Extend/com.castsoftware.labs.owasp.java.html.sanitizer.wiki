@@ -116,3 +116,7 @@ none
 ## Version 1.0.0 Release Notes
 * Initial publication
 * Defines as sanitization **1 method** of **1 classes**
+
+## Version 1.1.0 Release Notes
+* Added 2 blackbox files for QRs 8408 and 84820, in addition to the former 8410, because we have 3 XSS rules (reflected (non persistent) , persistent, and through API requests)   
+* still this definition is valid from AIP 8.3.16 (notation QRXXXX-), and required till 8.3.29 included.    
