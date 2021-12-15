@@ -25,8 +25,9 @@ This extension provides a blackbox file defining additional `sanitization method
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When use AIP 8.3.29 or below, and your JEE application write pages to the web, and you want to enable User input check Data flow analyzer with accurate results for the rule **Avoid cross-site scripting (persistent)**.   
-For AIP 8.3.30 and above, this extension is not required, as the definition is now integrated in the standard configuration.   
+When you **use AIP 8.3.29 or below**, and your JEE application write pages to the web, and you want to enable User input check Data flow analyzer with accurate results for the rule **Avoid cross-site scripting (persistent)**.   
+For **AIP 8.3.30 and above**, this extension is **not required**, as the definition is now integrated in the standard configuration.  
+See last row in table of AIP SP 30 RNs at: [RNs 8.3.30](https://doc.castsoftware.com/display/AIPCORE/8.3#8330)  
 
 
 How can one notice such a configuration is required ?
